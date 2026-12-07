@@ -14,4 +14,4 @@ const corsOptions = {
 };
 
 module.exports = corsOptions;
-// updated: 2026-11-30 build: 1796075373
+// updated: 2026-12-07 build: 1796681970
